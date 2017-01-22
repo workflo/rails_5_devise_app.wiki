@@ -21,5 +21,6 @@
         git clone https://github.com/workflo/pwsafe.git
         cd pwsafe
         bundle install
-        rake db:setup
+        rake db:create
+        rake db:migrate
         rails s
