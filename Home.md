@@ -1,10 +1,16 @@
 == Setup on MacOS
 
+* Make sure XCode tools are installed:
+
+        xcode-select --install
+
 * Install [Homebrew](http://brew.sh/)
 
-    xcode-select --install
-    brew install rbenv ruby-build
-    echo 'eval "$(rbenv init -)"' >> ~/.bashrc
-    rbenv install 2.3.0
-    rbenv global 2.3.0
-    gem install bundler
+        brew install rbenv ruby-build
+        echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+
+* Install Ruby and Bundler
+
+        rbenv install 2.3.0
+        rbenv global 2.3.0
+        gem install bundler
