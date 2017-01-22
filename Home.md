@@ -1,4 +1,4 @@
-## Setup on MacOS
+## Setup Ruby on MacOS
 
 * Make sure XCode tools are installed:
 
@@ -8,9 +8,18 @@
 
         brew install rbenv ruby-build
         echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+        brew install libpqxx
 
 * Install Ruby and Bundler
 
         rbenv install 2.3.0
         rbenv global 2.3.0
         gem install bundler
+
+## Setup PwSafe
+
+        git clone https://github.com/workflo/pwsafe.git
+        cd pwsafe
+        bundle install
+        rake db:setup
+        rails s
