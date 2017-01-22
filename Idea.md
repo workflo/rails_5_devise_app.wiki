@@ -13,4 +13,4 @@ Wenn ein User sein Passwort ändern möchte, muss nur sein privater Schlüssel e
 
 ## Probleme
 
-Schwierig wird es, wenn ein User sein Passwort vergisst. Dabei hilft dann eigentlich nur ein zweiter automatisch generierter _Wiederherstellungsschlüssel_ (sprich: ein langes Passwort, das bei der Anmeldung generiert wird), das sich der User am besten einmal abschreiben oder ausdrucken sollte, um auch beim Verlust seines persönlichen Passworts noch wieder an seine Daten zu gelangen.
+Schwierig wird es, wenn ein User sein Passwort vergisst. Dabei hilft dann eigentlich nur ein zweiter, automatisch generierter _Wiederherstellungsschlüssel_ (sprich: ein langes Passwort, das bei der Anmeldung generiert wird), das sich der User am besten einmal abschreiben oder ausdrucken sollte, um auch beim Verlust seines persönlichen Passworts noch wieder an seine Daten zu gelangen. Mit diesem Schlüssel wird dann auch initial der private Schlüssel des Users verschlüsselt, so das für jeden User immer insgesamt zwei unterschiedlich verschlüsselte Versionen seines privaten Schlüssels vorliegen.
