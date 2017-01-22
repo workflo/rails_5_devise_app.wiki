@@ -1,4 +1,4 @@
-== Setup on MacOS
+## Setup on MacOS
 
 * Make sure XCode tools are installed:
 
